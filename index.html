@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#321333">
+<title>Happy Birthday Stacy 💗</title>
+<style>
+:root{--pink:#ff8fbd;--rose:#e85c9b;--gold:#ffe2a8;--glass:#ffffff16}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:#fff7fb;font-family:Georgia,serif;background:radial-gradient(circle at 20% 10%,#70406f,#35183e 48%,#160d2d);min-height:100vh;overflow-x:hidden}
+button{font:inherit;cursor:pointer}.stars,.petals{position:fixed;inset:0;pointer-events:none;z-index:0}
+.star{position:absolute;color:#ffe6ad;animation:twinkle 2.5s infinite alternate}
+@keyframes twinkle{to{opacity:.2;transform:scale(.5)}}
+main,header,nav,footer{position:relative;z-index:1}
+header{text-align:center;padding:42px 16px 24px}
+.kicker{letter-spacing:4px;font:12px Arial;color:#ffd1e5}
+h1{font-size:clamp(42px,9vw,78px);color:#ffd5e8;text-shadow:0 0 26px #ff75b7;margin:16px 0}
+h2{color:#ffd5e8}p{line-height:1.85;color:#fff0f7;font-size:17px}
+nav{position:sticky;top:0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:12px;background:#24112de8;backdrop-filter:blur(12px)}
+nav button,.btn{border:1px solid #ffc2df;background:#a83f7c;color:white;border-radius:30px;padding:10px 16px}
+nav button:hover,.btn:hover{background:#d85b9b;transform:translateY(-2px)}
+main{max-width:1000px;margin:auto;padding:16px}
+.page{display:none;animation:fade .55s ease}.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.panel{background:var(--glass);border:1px solid #ffffff35;border-radius:24px;padding:24px;margin:16px 0;text-align:center;box-shadow:0 15px 45px #10051c55;backdrop-filter:blur(10px)}
+.big{font-size:76px;animation:bob 2.4s infinite}@keyframes bob{50%{transform:translateY(-10px)}}
+.gold{color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.note{padding:19px;border-radius:18px;background:#ffffff12;border:1px solid #ffc5df55;line-height:1.8}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.gallery figure{margin:0;background:#ffffff12;border:1px solid #ffd0e655;border-radius:18px;padding:10px;overflow:hidden}
+.gallery img,.gallery video{width:100%;height:320px;object-fit:cover;border-radius:12px;display:block}
+.gallery figcaption{padding:10px 4px;color:#ffe1ef;line-height:1.5}
+.gift{border:1px solid #ffc7e6;background:#ffffff12;border-radius:18px;padding:20px;color:white}
+.gift span{display:block;font-size:44px;margin-bottom:8px}
+#reveal{min-height:90px;line-height:1.8;color:#ffe2ef}
+footer{text-align:center;padding:35px 12px;color:#ffd4e8}
+#music{position:fixed;right:15px;bottom:15px;z-index:5;border:2px solid white;border-radius:50%;width:54px;height:54px;background:#e86ca8;color:white;font-size:22px}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:8}
+@media(max-width:520px){nav button{font-size:12px;padding:8px 10px}.panel{padding:17px}.gallery img,.gallery video{height:280px}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div><canvas id="confetti"></canvas>
+<header>
+ <div class="kicker">A LITTLE UNIVERSE MADE WITH LOVE</div>
+ <h1>Happy Birthday Stacy! 💗</h1>
+ <p>My Cutie Pie · My Sweetheart · My Sunshine ✨</p>
+ <button class="btn" onclick="celebrate()">Make a birthday wish 🎉</button>
+</header>
+<nav>
+ <button onclick="page('welcome')">Home</button><button onclick="page('letter')">Love letter</button>
+ <button onclick="page('beauty')">A little appreciation</button><button onclick="page('memories')">Your photos</button>
+ <button onclick="page('videos')">Your videos</button><button onclick="page('gifts')">Magic gifts</button>
+ <button onclick="page('dream')">Our little dream</button><button onclick="page('promises')">My promises</button>
+ <button onclick="page('last')">Final surprise</button>
+</nav>
+<main>
+<section id="welcome" class="page active">
+ <div class="panel"><div class="big">🎂</div><h2>To the birthday girl, Stacy</h2>
+ <p>Today the world celebrates the day you arrived in it. I wish I could be beside you, see your smile and give you a warm birthday hug. Until then, I made this little corner of the internet just for you.</p>
+ <p class="gold">May your year be full of peace, good health, laughter and beautiful surprises. ❤️</p></div>
+ <div class="panel"><h2>A tiny birthday wish 🌷</h2><p>Keep being wonderfully yourself. Keep dreaming big, laughing freely and taking care of that precious heart of yours.</p></div>
+</section>
+<section id="letter" class="page"><div class="panel"><h2>💌 A letter from my heart</h2>
+ <p>My dearest Stacy,</p>
+ <p>I feel genuinely lucky that our paths crossed. You came into my life unexpectedly, and getting to know you has become something I look forward to. I want to learn about your dreams, your favourite places, your little habits and all the things that make you who you are.</p>
+ <p>I wish I could give you a real birthday hug today. Even from far away, I wanted to make something thoughtful so you could feel celebrated.</p>
+ <p>I don't want to rush what we are building. I want us to keep learning about each other with honesty, patience and care. I hope I can become someone you feel comfortable laughing with, talking to and trusting.</p>
+ <p class="gold">Happy birthday, sweetheart. Thank you for being you. ❤️</p></div></section>
+<section id="beauty" class="page"><div class="panel"><h2>🌹 Little things I adore about you</h2>
+ <div class="grid">
+ <div class="note">Your smile has a lovely warmth that makes a moment feel brighter.</div>
+ <div class="note">Your eyes are expressive and beautiful — they seem to hold so many little stories.</div>
+ <div class="note">I love seeing your different hairstyles. Your natural look and your open hair both have their own charm.</div>
+ <div class="note">Your photos show such a lovely mix of confidence, softness and personality.</div>
+ <div class="note">You don't need to try to be anyone else. Your individuality is part of what makes you special.</div>
+ <div class="note">More than appearance, I want to appreciate your thoughts, your kindness and the person you are becoming.</div>
+ </div></div></section>
+<section id="memories" class="page"><div class="panel"><h2>📸 Stacy's little photo gallery</h2><p>Four moments, four reasons to smile. Tap a photo to view it larger.</p>
+ <div class="gallery">
+ <figure><a href="stacy-photo-1.jpg" target="_blank"><img src="stacy-photo-1.jpg" alt="Stacy smiling in a pink bonnet"></a><figcaption>That sweet smile in pink — effortlessly lovely. 💗</figcaption></figure>
+ <figure><a href="stacy-photo-2.jpg" target="_blank"><img src="stacy-photo-2.jpg" alt="Stacy outdoors in a white cardigan"></a><figcaption>Confident, graceful and completely yourself. ✨</figcaption></figure>
+ <figure><a href="stacy-photo-3.jpg" target="_blank"><img src="stacy-photo-3.jpg" alt="Stacy smiling in a pink bonnet"></a><figcaption>A close-up of a smile worth celebrating. 🌸</figcaption></figure>
+ <figure><a href="stacy-photo-4.jpg" target="_blank"><img src="stacy-photo-4.jpg" alt="Stacy smiling with natural curly hair"></a><figcaption>Your curls and that bright smile — beautiful. 🦋</figcaption></figure>
+ </div></div></section>
+<section id="videos" class="page"><div class="panel"><h2>🎬 Your little video moments</h2><p>A tiny collection of memories to replay whenever you like.</p>
+ <div class="gallery">
+ <figure><video controls playsinline preload="metadata"><source src="stacy-video-1.mp4" type="video/mp4">Your browser does not support video.</video><figcaption>Video memory one 💞</figcaption></figure>
+ <figure><video controls playsinline preload="metadata"><source src="stacy-video-2.mp4" type="video/mp4">Your browser does not support video.</video><figcaption>Video memory two 🌷</figcaption></figure>
+ </div></div></section>
+<section id="gifts" class="page"><div class="panel"><h2>🎁 Open your little magic gifts</h2><p>Choose any box — each one has a wish for you.</p>
+ <div class="grid">
+ <button class="gift" onclick="gift(0)"><span>🎀</span>Gift of joy</button><button class="gift" onclick="gift(1)"><span>💝</span>Gift of affection</button>
+ <button class="gift" onclick="gift(2)"><span>🌹</span>Gift of roses</button><button class="gift" onclick="gift(3)"><span>💎</span>Gift of confidence</button>
+ <button class="gift" onclick="gift(4)"><span>🧸</span>Virtual hug</button><button class="gift" onclick="gift(5)"><span>🌙</span>Sweet dreams</button>
+ <button class="gift" onclick="gift(6)"><span>🦋</span>New beginnings</button><button class="gift" onclick="gift(7)"><span>💌</span>Secret note</button>
+ </div><div class="panel"><div id="reveal">Your surprise will appear here… 💗</div></div></div></section>
+<section id="dream" class="page"><div class="panel"><h2>🌍 A dream of meeting you</h2><div class="big">✈️</div>
+ <p>One day, if we continue growing closer and both feel ready, I would love to visit Zambia and see your country through your eyes.</p>
+ <p>I imagine exploring beautiful places, trying local food, taking silly pictures, sharing long conversations and spending 15–20 days making memories together. I would plan comfortable accommodation and respect what feels right and safe for both of us.</p>
+ <p>There is no pressure or promise that needs to be rushed. I simply hope we get the chance to turn this lovely idea into a real memory someday.</p>
+ <p class="gold">For now, let's keep getting to know each other, one day at a time. ❤️</p></div></section>
+<section id="promises" class="page"><div class="panel"><h2>🤞 A few promises I want to keep</h2>
+ <div class="grid">
+ <div class="note">I will try to listen and understand instead of assuming.</div><div class="note">I will respect your feelings, choices and personal space.</div>
+ <div class="note">I will be honest about my intentions.</div><div class="note">I will never ask you to change the things that make you yourself.</div>
+ <div class="note">I will encourage your dreams and celebrate your wins.</div><div class="note">I will keep making an effort to bring kindness and laughter into our conversations.</div>
+ </div><p>I cannot promise that every day will be perfect. I can promise to keep choosing patience, respect and honesty.</p></div></section>
+<section id="last" class="page"><div class="panel"><div class="big">💖</div><h2>One last birthday wish</h2>
+ <p>Stacy, I may be far away and unable to hand you a present today, but I hope this little website makes you feel special. Thank you for coming into my life and letting me know you.</p>
+ <p>Please take good care of yourself. Eat well, rest well, chase your dreams and never hide that beautiful smile.</p>
+ <h1 style="font-size:clamp(32px,7vw,58px)">You deserve the sweetest year! 💗</h1>
+ <p class="gold">Happy Birthday once again, my Cutie Pie. 🎂</p><button class="btn" onclick="celebrate()">Celebrate again 🎆</button></div></section>
+</main>
+<footer>Made with affection for Stacy · Happy Birthday! 💗</footer>
+<button id="music" onclick="musicToggle()" aria-label="Play birthday melody">♫</button>
+<script>
+function page(id){document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'})}
+const starBox=document.getElementById('stars');for(let i=0;i<65;i++){let s=document.createElement('span');s.className='star';s.textContent='✦';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(8+Math.random()*13)+'px';s.style.animationDelay=Math.random()*3+'s';starBox.appendChild(s)}
+setInterval(()=>{let h=document.createElement('span');h.className='star';h.textContent=['💗','🌸','✨','🦋'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'%';h.style.top='100%';h.style.fontSize='22px';h.style.transition='transform 8s linear,opacity 8s';document.body.appendChild(h);requestAnimationFrame(()=>{h.style.transform='translateY(-110vh) rotate(360deg)';h.style.opacity='0'});setTimeout(()=>h.remove(),8200)},850);
+const gifts=['May your days be full of laughter and little joys. 🎀','A reminder that you are appreciated and worth celebrating. 💝','Sending you a thousand imaginary roses. 🌹','You are precious exactly as you are. Never forget your worth. 💎','A big warm birthday hug from far away! 🧸','May your nights be peaceful and your dreams beautiful. 🌙','May this new year bring growth, courage and lovely beginnings. 🦋','My secret note: I feel lucky that I got to know you, Stacy. 💌'];
+function gift(n){document.getElementById('reveal').textContent=gifts[n];burst()}
+const canvas=document.getElementById('confetti'),ctx=canvas.getContext('2d');let bits=[];function size(){canvas.width=innerWidth;canvas.height=innerHeight}size();addEventListener('resize',size);
+function burst(){for(let i=0;i<100;i++)bits.push({x:innerWidth/2,y:innerHeight*.45,vx:(Math.random()-.5)*11,vy:(Math.random()-.8)*12,life:85,r:2+Math.random()*5})}
+function celebrate(){burst();burst()}
+function draw(){ctx.clearRect(0,0,canvas.width,canvas.height);bits.forEach((b,i)=>{b.x+=b.vx;b.y+=b.vy;b.vy+=.14;b.life--;ctx.fillStyle=['#ff9bc8','#ffe4a6','#fff','#d7a5ff'][i%4];ctx.fillRect(b.x,b.y,b.r,b.r)});bits=bits.filter(b=>b.life>0);requestAnimationFrame(draw)}draw();
+let audio,playing=false,timer;const melody=[[392,.32],[392,.32],[440,.64],[392,.64],[523,.64],[494,1],[392,.32],[392,.32],[440,.64],[392,.64],[587,.64],[523,1],[392,.32],[392,.32],[784,.64],[659,.64],[523,.64],[494,.64],[440,1],[698,.32],[698,.32],[659,.64],[523,.64],[587,.64],[523,1.2]];let ni=0;
+function tone(){if(!playing)return;if(ni>=melody.length)ni=0;let [f,d]=melody[ni++],o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,audio.currentTime);g.gain.exponentialRampToValueAtTime(.10,audio.currentTime+.03);g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+d);o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+d+.03);timer=setTimeout(tone,d*1000)}
+async function musicToggle(){if(!audio)audio=new(window.AudioContext||window.webkitAudioContext)();await audio.resume();playing=!playing;document.getElementById('music').textContent=playing?'Ⅱ':'♫';if(playing){ni=0;tone()}else clearTimeout(timer)}
+</script>
+</body></html>
